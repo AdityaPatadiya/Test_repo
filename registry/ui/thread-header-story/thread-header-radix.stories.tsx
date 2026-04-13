@@ -1,0 +1,16 @@
+import ThreadHeader from '@/bases/base/components/ui/thread-header';
+// Replace nextjs-vite with the name of your framework
+import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+
+const meta: Meta = {
+  title: "design/radix/ThreadHeader",
+  argTypes: {},
+};
+
+export default meta;
+
+type Story = StoryObj<typeof meta>;
+
+export const Default: Story = {
+  args: {},
+};

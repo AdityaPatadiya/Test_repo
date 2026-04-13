@@ -1,0 +1,16 @@
+import LegalHelp from '@/bases/base/components/ui/legal-help';
+// Replace nextjs-vite with the name of your framework
+import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+
+const meta: Meta = {
+  title: "design/radix/LegalHelp",
+  argTypes: {},
+};
+
+export default meta;
+
+type Story = StoryObj<typeof meta>;
+
+export const Default: Story = {
+  args: {},
+};
